@@ -11,8 +11,8 @@ git clone https://github.com/drycleaningconnection/datasets.git
 
 | Dataset |  CSV   |JSON|
 |---------|-----|------|
-| [Brands](https://github.com/drycleaningconnection/datasets/src/brands)  | ✅ | ✅ |
-| [Couture](https://github.com/drycleaningconnection/datasets/src/couture)  | ✅ | ✅ |
+| [Brands](src/brands)  | ✅ | ✅ |
+| [Couture](src/couture)  | ✅ | ✅ |
 
 
 # Update Log
