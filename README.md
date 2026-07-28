@@ -21,10 +21,5 @@ git clone https://github.com/drycleaningconnection/datasets.git
 |---------------|---------------------------|
 | July 28, 2026 | Release of first datasets |
 
-| Dataset |  CSV   |JSON|
-|---------|-----|------|
-| [Brands](https://github.com/drycleaningconnection/datasets/src/brands)  | ✅ | ✅ |
-| [Couture](https://github.com/drycleaningconnection/datasets/src/couture)  | ✅ | ✅ |
-
 # License
 MIT
