@@ -21,5 +21,9 @@ git clone https://github.com/drycleaningconnection/datasets.git
 |---------------|---------------------------|
 | July 28, 2026 | Release of first datasets |
 
+# Disclaimer
+
+These datasets are not endorsed by, directly affiliated with, maintained, authorized, or sponsored by any company. All product and company names are the registered trademarks of their original owners. The use of any trade name or trademark is for identification and reference purposes only and does not imply any association with the trademark holder of their product brand.
+
 # License
 MIT
